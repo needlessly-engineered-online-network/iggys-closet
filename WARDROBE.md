@@ -1,6 +1,6 @@
 # WARDROBE.md — Rockefeller's ledger
 
-Every item, sports flag, pick count, latest grade. The 3 AM job logs picks; the 8 PM job logs grades. Thursday's purge reads this file: lowest grade and zero picks are on the block, sports items and exempted favorites are not. Started with 26 outfits (2026-12-12); keep 20 total (Jimmy, 2026-12-12).
+Every item, sports flag, pick count, latest grade. The 3 AM job logs picks; the 8 PM job logs grades. Thursday's purge reads this file: lowest grade and zero picks are on the block, sports items and exempted favorites are not. Started with 26 outfits (2026-12-12); keep 20 total (Jimmy, 2026-12-12). Categories: work (14 suits), casual (9 team outfits + khakis), home (sweatpants, pajamas) — recorded per item in wardrobe.yaml. Dress/grade times are settable per user.
 
 ## Items
 

@@ -1,0 +1,236 @@
+# Rockefeller's wardrobe — machine-readable ledger
+# Any agent can run this: read the rules, dress, grade, purge, log.
+# Categories: work / home / casual. Times are settable per user.
+owner: Rockefeller
+started: 2026-12-12
+started_count: 26
+keep_total: 20
+identity:
+  base: blank white mannequin, no face — the default; always keep it so the user can go back
+  base_reference: refs/base-mannequin-blank.webp
+  face: sculpted mannequin face (Jimmy hearted it 2026-12-12), pending his confirm to set
+  face_reference: refs/media-generation-rockefeller-face-mannequin-0-923e0704-ad44-490b-b3f4-c67620a0d18b.webp
+rules:
+  weekdays: business suit, owner's pick
+  weekends: check sports, priority order below, wear a piece from the top team playing with casual matching clothes;
+    no sports -> casual wardrobe or sourced social piece
+  sports_priority:
+  - Washington Redskins
+  - Washington Capitals
+  - Washington Bullets
+  - Washington Nationals
+  grading: honest 1-10 nightly; sports and pajamas never graded
+  sourcing:
+    monday: Instagram
+    wednesday: TikTok
+    friday: Instagram
+    note: one fresh piece copied piece for piece from top results
+    sourced not invented: null
+  purge:
+    day: Thursday
+    rule: lowest grade + zero picks out
+    replaced same number sourced: null
+    never above keep_total; first purge cuts 26 to 20: null
+  exemption: owner may keep anything he likes by declaring it, even low-graded or never picked; sports and pajamas
+    always exempt
+  times:
+    dress: 03:00
+    grade_pajamas: '20:00'
+    timezone: America/Detroit
+    note: settable per user; iggy runs 07:00/21:00, Rockefeller 03:00/20:00
+items:
+- name: brand-navy-suit-light-blue-tie
+  category: work
+  sports: false
+  picks: 1
+  latest_grade: null
+  source: Jimmy, 2026-12-12
+  notes: The mannequin suit in NEON brand colors, company light-blue tie, shoes, no base. Current avatar. Rockefeller
+    exemption declared.
+- name: italian-pinstripe-double-breasted
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Charcoal pinstripe double-breasted suit, white shirt, black polka-dot tie, red pocket square, sunglasses,
+    watch. Reference: wardrobe/refs/italian-suit-instagram.jpg'
+- name: italian-spezzato-blue-blazer
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Royal-blue double-breasted blazer, gold buttons, blue pinstripe shirt, cream trousers, red striped tie,
+    sunglasses. Reference: wardrobe/refs/italian-spezzato.jpg'
+- name: neapolitan-double-breasted
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Navy Neapolitan double-breasted suit, open-collar white shirt. Reference: wardrobe/refs/neapolitan-double-breasted.jpg'
+- name: english-double-breasted
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Charcoal English double-breasted suit, white shirt. Reference: wardrobe/refs/english-double-breasted.jpg'
+- name: grey-blazer-turtleneck
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Grey blazer, dark turtleneck, dark trousers. Reference: wardrobe/refs/grey-blazer-turtleneck.jpg'
+- name: steel-blue-business-suit
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Steel-blue suit, light-blue shirt, navy tie, brown shoes. Reference: wardrobe/refs/business-suits-instagram.jpg'
+- name: slate-blue-business-suit
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Slate-blue suit, black turtleneck, white pocket square. Reference: wardrobe/refs/business-suits-instagram.jpg'
+- name: midnight-blue-business-suit
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Midnight-blue suit, white shirt, black tie, white pocket square. Reference: wardrobe/refs/business-suits-instagram.jpg'
+- name: charcoal-quiet-luxury-suit
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Charcoal suit, white shirt, black tie. Reference: wardrobe/refs/business-suits-instagram.jpg'
+- name: dark-brown-quiet-luxury-suit
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Dark-brown suit, white shirt, brown tie. Reference: wardrobe/refs/business-suits-instagram.jpg'
+- name: grey-suit-navy-tie
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Grey suit, white shirt, navy tie. Reference: wardrobe/refs/business-suits-instagram.jpg'
+- name: navy-suit-burgundy-tie
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Navy suit, white shirt, burgundy tie, brown shoes. Reference: wardrobe/refs/business-suits-instagram.jpg'
+- name: charcoal-suit-forest-green-tie
+  category: work
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Instagram, Jimmy's pick 2026-12-12
+  notes: 'Charcoal suit, white shirt, forest-green tie, white pocket square. Reference: wardrobe/refs/business-suits-instagram.jpg'
+- name: redskins-weekend
+  category: casual
+  sports: true
+  picks: 0
+  latest_grade: null
+  source: team
+  notes: 'Burgundy and gold Redskins jersey, cap, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-redskins-weekend-0-7b36fd67-9385-40dc-8123-3f345e261bb0.webp'
+- name: capitals-weekend
+  category: casual
+  sports: true
+  picks: 0
+  latest_grade: null
+  source: team
+  notes: 'Red Capitals hockey jersey, cap, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-capitals-weekend-0-188d50fb-f085-4119-925a-5d1befc0e10a.webp'
+- name: capitals-ovechkin-blue
+  category: casual
+  sports: true
+  picks: 0
+  latest_grade: null
+  source: Jimmy, 2026-12-12
+  notes: 'Blue Capitals Ovechkin number 8 jersey with captain C, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-capitals-ovechkin-blu-0-861fd93a-0c19-4f22-92e4-5318455f97fb.webp'
+- name: capitals-ovechkin-black
+  category: casual
+  sports: true
+  picks: 0
+  latest_grade: null
+  source: Jimmy, 2026-12-12
+  notes: 'Black classic dome Capitals Ovechkin number 8 jersey, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-capitals-ovechkin-bla-0-b9464a6c-b00a-41f9-b24f-6d445a148223.webp'
+- name: bullets-weekend
+  category: casual
+  sports: true
+  picks: 0
+  latest_grade: null
+  source: team
+  notes: 'Normal casual shirt, blue New Era Hardwood Classic 59FIFTY fitted hat with the classic Bullets retro logo
+    (Rally House 32052538), regular casual pants, black leather jacket open, sneakers. Always exempt. Reference:
+    wardrobe/refs/media-generation-wardrobe-bullets-weekend-v4-0-66a07843-bced-4e61-96c5-662200fd2554.webp'
+- name: bullets-summer
+  category: casual
+  sports: true
+  picks: 0
+  latest_grade: null
+  source: team
+  notes: 'Classic blue Bullets jersey number 23, cap, shorts, basketball sneakers. Summer outfit. Always exempt.
+    Reference: wardrobe/refs/media-generation-wardrobe-bullets-weekend-v2-0-6f612d1c-9f10-41e4-8a2a-9f046d65d11c.webp'
+- name: nationals-weekend
+  category: casual
+  sports: true
+  picks: 0
+  latest_grade: null
+  source: team
+  notes: 'Nationals jersey, red curly-W cap, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-nationals-weekend-0-2e4e88ce-ac20-4487-99ce-9156efde65c9.webp'
+- name: redskins-hoodie
+  category: casual
+  sports: true
+  picks: 0
+  latest_grade: null
+  source: Jimmy, 2026-12-12
+  notes: 'Burgundy hoodie with Redskins logo and gold hood lining (Jimmy supplied the image), jeans, sneakers. Winter
+    random pick. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-redskins-hoodie-0-6c5cfaf5-a6d3-44f4-95c5-972f1d868823.webp'
+- name: redskins-varsity-beanie
+  category: casual
+  sports: true
+  picks: 0
+  latest_grade: null
+  source: Jimmy, 2026-12-12
+  notes: 'Burgundy varsity jacket with cream sleeves and logo, pom beanie, jeans, sneakers. Winter random pick.
+    Always exempt. Sources: wardrobe/refs/redskins-varsity-source.png, wardrobe/refs/redskins-beanie-source.png'
+- name: grey-sweatpants
+  category: home
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Jimmy, 2026-12-12
+  notes: 'Grey drawstring sweatpants, white t-shirt, white sneakers. Mix and match with team gear. Reference: wardrobe/refs/media-generation-wardrobe-grey-sweatpants-0-9d28f088-7b4b-4c41-b4b7-86a3aa018cbd.webp'
+- name: khaki-pants
+  category: casual
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Jimmy, 2026-12-12
+  notes: 'Khaki casual pants, plain casual shirt, sneakers. Mix and match. Reference: wardrobe/refs/media-generation-wardrobe-khaki-pants-0-cc223bd6-50a5-40d5-bb3d-f0d254d6a5f7.webp'
+- name: pajamas
+  category: home
+  sports: false
+  picks: 0
+  latest_grade: null
+  source: Jimmy, 2026-12-12
+  notes: 'Blue and white striped nightshirt monogrammed with an embroidered R on the chest, matching nightcap, slippers.
+    Nightly, not graded. Reference: wardrobe/refs/media-generation-wardrobe-pajamas-monogram-0-ea5d7c00-3247-4146-944d-b70707c46680.webp'
+categories:
+  work: weekday business suits
+  home: pajamas, sweatpants — at home, nightly
+  casual: team gear and casual matching clothes, weekends

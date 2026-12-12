@@ -1,6 +1,6 @@
 # WARDROBE.md — Rockefeller's ledger
 
-Every item, sports flag, pick count, latest grade. The 3 AM job logs picks; the 8 PM job logs grades. Thursday's purge reads this file: lowest grade and zero picks are on the block, sports items and exempted favorites are not.
+Every item, sports flag, pick count, latest grade. The 3 AM job logs picks; the 8 PM job logs grades. Thursday's purge reads this file: lowest grade and zero picks are on the block, sports items and exempted favorites are not. Started with 26 outfits (2026-12-12); keep 20 total (Jimmy, 2026-12-12).
 
 ## Items
 
@@ -51,3 +51,4 @@ One dated line per dress/grade/purge event.
 - New sourced pieces enter with zero picks and no grade — the clock starts immediately.
 - New clothes are sourced, not invented: Monday Instagram, Wednesday TikTok, Friday Instagram — one fresh piece copied piece for piece from the top results.
 - Pajamas nightly at 8 PM, not graded.
+- Wardrobe cap: 20 total (started 26). Thursday purge brings the count to 20; after that, every fresh piece in means one piece out.

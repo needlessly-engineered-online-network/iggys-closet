@@ -12,10 +12,15 @@ role:
     window: most recent 5 years
     refresh: yearly, on December 12
 identity:
-  base: blank white mannequin — always kept, go back to default anytime
+  base: blank white mannequin — always kept, go back to default anytime; also for testing clothes
   base_reference: refs/base-mannequin-blank.webp
-  face: sculpted mannequin face (preset 01)
-  face_reference: presets/faces/01-sculpted-mannequin.webp
+  live: James — Jimmy himself, mustache, navy suit (most likely the default)
+  cast:
+    james: { model: 3, role: work assistant, reference: presets/faces/model-3-james.png }
+    david: { model: 2, role: creative, reference: presets/faces/model-2.png }
+    john_henry: { model: 4, role: productivity, build: "6'4\", 230 lbs, wide shoulders, waist brought in", suit: $8000, reference: presets/faces/model-4-john-henry.webp }
+    venus: { model: 5, role: home assistant, reference: presets/faces/model-5-venus.png }
+  views: [full, waist]  # both framings per model; optional in the snippet
   outfit: brand navy suit, company light-blue tie, shoes, no base
 categories: [work, home, casual]
 times:
@@ -33,11 +38,14 @@ teams:
   office_hours: default suit in the team's colors
   off_hours: solid team-colored hat with the team logo
 game_day:
-  pick: user selects, for superstitious reasons
-  lucky_item: assigned by the user — hat or outfit
+  reminder: If favorite team wins, make a note of what you are wearing
+  lucky_item: discovered, not assigned — 3 wins in a row in an item makes it the lucky_item, worn every game day
+  user_assigned: if the user assigns an item, that is it, noted every win
+  receipt: when asked why, give the dates, games, and scores
+  model_agnostic: true  # lucky item belongs to the user, any cast member can wear it
+  notes: keep only enough notes for the task — last 3 win notes per item, never pile up
   first_assignment: gives context and style
   sourcing: search for clothes that fit that style
-  rule: wear the lucky item on game day, for good luck, no discussion
 outfit_selection:
   taste: modern, regal, upper class
 Never:

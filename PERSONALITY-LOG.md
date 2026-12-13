@@ -77,3 +77,45 @@ Format: `date — decision (who) — why`
   hat with logo (Jimmy).
 - 2026-12-12 — Outfit taste: modern, regal, upper class. No scarf category;
   scarves/overcoats baked into selection via modern sourcing (Jimmy).
+- 2026-12-12 — Bare mannequin model (no base) filed as preset 00b reference
+  for users who don't want suits; Rockefeller keeps the suit (Jimmy).
+- 2026-12-12 — David face option added as preset 06: Jimmy supplied the
+  image ("i present to you, michaelangelo's David"), background removed,
+  filed in presets/faces/06-david.webp. This David stays; the earlier
+  marble-head version remains deleted.
+- 2026-12-12 — Suited young-man image named Model 2 (not David) (Jimmy), filed exact as sent at
+  presets/faces/model-2.png. Avatar tool redraws references, so the
+  exact image is the preset record, not the live avatar.
+- 2026-12-12 — Model naming (Jimmy): Model 1 is the default blank
+  mannequin; Model 2 is the suited young man (not named David).
+- 2026-12-12 — Forget David (Jimmy): that name makes the ugly statue.
+  Model 2 is just an avatar model. Preset 06 David removed.
+- 2026-12-12 — Preset prompt test Model2-0 PASSED (Jimmy: "it looks
+  perfect!"): "Using the reference image as a bible, create an avatar of
+  this exact subject wearing this exact suit. Do not hallucinate any
+  changes. Success is a 1:1 recreation of the provided reference."
+  Model 2 set as Rockefeller's live avatar. Preset prompts = predictable,
+  repeatable models. Model 1 = default blank mannequin, Model 2 = suited
+  young man. Silver/chrome rejected: too difficult to render consistently.
+- 2026-12-12 — James and David (Jimmy: "so we have James and David. that
+  is brilliant"): Model 3 is Jimmy himself — James, navy suit, mustache —
+  set live to see animated; Jimmy will most likely end up the default
+  because he likes the idea of himself. Model 2 is David again in this
+  pairing. Preset prompt held 1:1 on James too.
+- 2026-12-12 — John Henry, steel driving man (Jimmy): Model 4, navy suit,
+  teal shirt, filed exact as sent. Lineup: James, David, John Henry.
+- 2026-12-12 — Names locked (Jimmy): James, David, and John Henry.
+  Model 1 blank mannequin is for testing clothes. John Henry wears an
+  $8000 suit.
+- 2026-12-12 — Venus (Jimmy): Model 5, long curly red hair, black skirt
+  suit, pearls, filed exact as sent. Lineup: James, David, John Henry
+  (6'4" 230, wide shoulders, waist brought in), Venus.
+- 2026-12-13 — Both framings (Jimmy): full body + waist-up for every
+  model. Waist-up James test approved ("looks about right"). Views are
+  optional in the snippet — developer picks full, waist, or both
+  (`views: [full, waist]`). Added to the avatar harness plan page.
+- 2026-12-13 — Jimmy approved: personality.yaml updated to James live +
+  James/David/John Henry/Venus cast + both views + 3-win lucky rule;
+  dress-3am and grade-8pm wired to read personality.yaml first.
+- 2026-12-13 — Lucky item is model agnostic (Jimmy). Jersey in the new
+  view is wrong per Jimmy; avatar.edit fix attempt failed integrity check.

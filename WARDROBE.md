@@ -6,7 +6,7 @@ Every item, sports flag, pick count, latest grade. The 3 AM job logs picks; the 
 
 | Item | Sports | Picks | Latest grade | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
-| brand-navy-suit-light-blue-tie | no | 1 | — | Jimmy, 2026-12-12 | The mannequin suit in NEON brand colors, company light-blue tie, shoes, no base. Current avatar. Rockefeller exemption declared. |
+| brand-navy-suit-light-blue-tie | no | 1 | 9 | Jimmy, 2026-12-12 | The mannequin suit in NEON brand colors, company light-blue tie, shoes, no base. Current avatar. Rockefeller exemption declared. |
 | italian-pinstripe-double-breasted | no | 0 | — | Instagram, Jimmy's pick 2026-12-12 | Charcoal pinstripe double-breasted suit, white shirt, black polka-dot tie, red pocket square, sunglasses, watch. Reference: wardrobe/refs/italian-suit-instagram.jpg |
 | italian-spezzato-blue-blazer | no | 0 | — | Instagram, Jimmy's pick 2026-12-12 | Royal-blue double-breasted blazer, gold buttons, blue pinstripe shirt, cream trousers, red striped tie, sunglasses. Reference: wardrobe/refs/italian-spezzato.jpg |
 | neapolitan-double-breasted | no | 0 | — | Instagram, Jimmy's pick 2026-12-12 | Navy Neapolitan double-breasted suit, open-collar white shirt. Reference: wardrobe/refs/neapolitan-double-breasted.jpg |
@@ -20,7 +20,7 @@ Every item, sports flag, pick count, latest grade. The 3 AM job logs picks; the 
 | grey-suit-navy-tie | no | 0 | — | Instagram, Jimmy's pick 2026-12-12 | Grey suit, white shirt, navy tie. Reference: wardrobe/refs/business-suits-instagram.jpg |
 | navy-suit-burgundy-tie | no | 0 | — | Instagram, Jimmy's pick 2026-12-12 | Navy suit, white shirt, burgundy tie, brown shoes. Reference: wardrobe/refs/business-suits-instagram.jpg |
 | charcoal-suit-forest-green-tie | no | 0 | — | Instagram, Jimmy's pick 2026-12-12 | Charcoal suit, white shirt, forest-green tie, white pocket square. Reference: wardrobe/refs/business-suits-instagram.jpg |
-| redskins-weekend | yes | 0 | — | team | Burgundy and gold Redskins jersey, cap, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-redskins-weekend-0-7b36fd67-9385-40dc-8123-3f345e261bb0.webp |
+| redskins-weekend | yes | 1 | — | team | Burgundy and gold Redskins jersey, cap, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-redskins-weekend-0-7b36fd67-9385-40dc-8123-3f345e261bb0.webp |
 | capitals-weekend | yes | 0 | — | team | Red Capitals hockey jersey, cap, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-capitals-weekend-0-188d50fb-f085-4119-925a-5d1befc0e10a.webp |
 | capitals-ovechkin-blue | yes | 0 | — | Jimmy, 2026-12-12 | Blue Capitals Ovechkin number 8 jersey with captain C, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-capitals-ovechkin-blu-0-861fd93a-0c19-4f22-92e4-5318455f97fb.webp |
 | capitals-ovechkin-black | yes | 0 | — | Jimmy, 2026-12-12 | Black classic dome Capitals Ovechkin number 8 jersey, jeans, sneakers. Always exempt. Reference: wardrobe/refs/media-generation-wardrobe-capitals-ovechkin-bla-0-b9464a6c-b00a-41f9-b24f-6d445a148223.webp |
@@ -41,6 +41,8 @@ One dated line per dress/grade/purge event.
 - `2026-12-12 13:17 — Ledger opened. Wearing brand-navy-suit-light-blue-tie (Jimmy's pick, set as avatar).`
 - `2026-12-12 13:51 — Jimmy added italian-pinstripe-double-breasted, sourced from Instagram.`
 - `2026-12-12 13:52 — Jimmy: not the tuxedo, the others are good. Added the other Italian-reel suits and the business-suit picks; placeholder house suits removed.`
+- `2026-12-12 20:00 — Graded brand-navy-suit-light-blue-tie 9/10. Changed into pajamas for the night (avatar verified). No new piece (Saturday), no purge.`
+- `2026-12-13 03:00 — Dressed in redskins-weekend for Sunday: Washington plays Houston at 1:00 PM ET, top priority team playing. Avatar swap verified.`
 
 ## Rules the ledger enforces
 

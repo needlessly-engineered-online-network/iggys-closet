@@ -1,0 +1,153 @@
+# iggy — wardrobe state (machine-readable)
+# Snapshot 2026-12-12. Human ledger + full rules: ../SKILL.md
+rules:
+  dress_time: '07:00'
+  grade_time: '21:00'
+  timezone: America/New_York
+  source_days: {sunday: Pinterest, tuesday: Instagram, friday: TikTok}
+  purge_day: Thursday
+  sports_never_graded_or_purged: true
+  exemption: owner-declared, by name, survives purge
+items:
+  - name: redskins-helmet
+    sports: true
+    picks: 1
+    grade: null
+    exempt: true
+  - name: capitals-black
+    sports: true
+    picks: 2
+    grade: null
+    exempt: true
+  - name: bullets-classic
+    sports: true
+    picks: 4
+    grade: null
+    exempt: true
+  - name: nats-city-connect
+    sports: true
+    picks: 0
+    grade: null
+    exempt: true
+  - name: caps-21
+    sports: true
+    picks: 0
+    grade: null
+    exempt: true
+  - name: caps-ovi-rookie
+    sports: true
+    picks: 0
+    grade: null
+    exempt: true
+  - name: skins-21
+    sports: true
+    picks: 0
+    grade: null
+    exempt: true
+  - name: wizards-21
+    sports: true
+    picks: 0
+    grade: null
+    exempt: true
+  - name: joe-gibbs-hat
+    sports: true
+    picks: 0
+    grade: null
+    exempt: true
+  - name: varsity-jacket-gibbs-hat
+    sports: true
+    picks: 0
+    grade: null
+    exempt: true
+  - name: varsity-jacket-gibbs-hat-headphones
+    sports: true
+    picks: 0
+    grade: null
+    exempt: true
+  - name: british-suit
+    sports: false
+    picks: 0
+    grade: null
+    exempt: false
+    purged: 2026-12-10
+  - name: christmas-tree
+    sports: false
+    picks: 0
+    grade: null
+    exempt: true
+  - name: corporate-assistant
+    sports: false
+    picks: 0
+    grade: null
+    exempt: false
+    purged: 2026-12-10
+  - name: corporate-woman
+    sports: false
+    picks: 0
+    grade: 8
+    exempt: true
+  - name: corporate-woman-white
+    sports: false
+    picks: 0
+    grade: null
+    exempt: true
+  - name: letterman-jacket-80s
+    sports: false
+    picks: 0
+    grade: null
+    exempt: true
+  - name: roman-toga
+    sports: false
+    picks: 0
+    grade: null
+    exempt: true
+  - name: varsity-jacket-80s-3d
+    sports: false
+    picks: 0
+    grade: null
+    exempt: true
+  - name: wall-street-1985
+    sports: false
+    picks: 0
+    grade: null
+    exempt: true
+  - name: byte-4-byte
+    sports: false
+    picks: 1
+    grade: 8
+    exempt: false
+  - name: blue-dress-fur-trim
+    sports: false
+    picks: 0
+    grade: null
+    exempt: true
+  - name: winter-navy-coat
+    sports: false
+    picks: 1
+    grade: 8
+    exempt: false
+  - name: winter-wideleg-coat
+    sports: false
+    picks: 1
+    grade: 8
+    exempt: false
+  - name: winter-cream-earmuff-coat
+    sports: false
+    picks: 1
+    grade: 8
+    exempt: false
+  - name: winter-striped-fuzzy-sweater
+    sports: false
+    picks: 0
+    grade: null
+    exempt: false
+  - name: winter-navy-stripe-flare
+    sports: false
+    picks: 0
+    grade: null
+    exempt: false
+  - name: pajamas
+    sports: false
+    picks: 0
+    grade: 8
+    exempt: true

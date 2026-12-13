@@ -1,5 +1,3 @@
-# iggy — wardrobe state (machine-readable)
-# Snapshot 2026-12-12. Human ledger + full rules: ../SKILL.md
 rules:
   dress_time: '07:00'
   grade_time: '21:00'
@@ -64,23 +62,11 @@ items:
     picks: 0
     grade: null
     exempt: true
-  - name: british-suit
-    sports: false
-    picks: 0
-    grade: null
-    exempt: false
-    purged: 2026-12-10
   - name: christmas-tree
     sports: false
     picks: 0
     grade: null
     exempt: true
-  - name: corporate-assistant
-    sports: false
-    picks: 0
-    grade: null
-    exempt: false
-    purged: 2026-12-10
   - name: corporate-woman
     sports: false
     picks: 0

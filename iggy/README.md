@@ -14,3 +14,13 @@ Rockefeller branch format so any agent can run either closet.
 
 Snapshot 2026-12-12. Live state (picks, grades, log) lives with iggy;
 this package is the formal record other agents build from.
+
+## Muse avatar-creation prompt (1:1 from reference)
+
+Jimmy's prompt of record for recreating an avatar from a reference image
+in Muse (verified 2026-12-12, 1:1 David):
+
+> Using the reference image as a bible, create an avatar of this exact subject wearing this exact suit. Do not hallucinate any changes. Success is a 1:1 recreation of the provided reference.
+
+Variant note: liquid-metal (Terminator 2 chrome) model tested 2026-12-12,
+rejected by Jimmy — "looked dumb in action." Do not use.

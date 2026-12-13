@@ -9,6 +9,11 @@ identity:
   model: skinny model of record; always pants or a skirt, never bare legs
   wrong: generations that drift boyish or drop the long hair
 categories: [sports, everyday, home]
+defaults:
+  base: refs/base-iggy.webp
+  outfit: byte-4-byte
+  outfit_image: refs/default-byte-4-byte.webp
+  when: no game and no other instruction -> wear the default outfit on the default base
 times:
   dress: '07:00'
   grade_pajamas: '21:00'

@@ -45,3 +45,6 @@ never:
   - invent clothes
   - file generated candidates before a human picks one
   - report a swap that didn't land
+avatar_creation_prompt: "Using the reference image as a bible, create an avatar of this exact subject wearing this exact suit. Do not hallucinate any changes. Success is a 1:1 recreation of the provided reference."
+notes:
+  - liquid-metal chrome model variant tested 2026-12-12, rejected by Jimmy (looked dumb in action)
